@@ -7,389 +7,384 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
 :root{
---bg:#f5f6f8;
---card:#ffffff;
---text:#111;
---sub:#666;
---accent:#000;
---shadow:rgba(0,0,0,.08);
+	--bg:#f5f6f8;
+	--card:#ffffff;
+	--text:#111;
+	--sub:#666;
+	--accent:#000;
+	--shadow:rgba(0,0,0,.08);
 }
 body.dark{
---bg:#111;
---card:#1c1c1c;
---text:#fff;
---sub:#aaa;
---accent:#fff;
---shadow:rgba(255,255,255,.06);
+	--bg:#111;
+	--card:#1c1c1c;
+	--text:#fff;
+	--sub:#aaa;
+	--accent:#fff;
+	--shadow:rgba(255,255,255,.06);
 }
 body{
-margin:0;
-font-family:'Inter',sans-serif;
-background:var(--bg);
-color:var(--text);
-transition:.3s;
+	margin:0;
+	font-family:'Inter',sans-serif;
+	background:var(--bg);
+	color:var(--text);
+	transition:.3s;
 }
 *{box-sizing:border-box;}
-
 .navbar{
-display:flex;
-align-items:center;
-justify-content:space-between;
-padding:14px 40px;
-background:var(--card);
-box-shadow:0 2px 12px var(--shadow);
-position:sticky;
-top:0;
-z-index:100;
+	display:flex;
+	align-items:center;
+	justify-content:space-between;
+	padding:14px 40px;
+	background:var(--card);
+	box-shadow:0 2px 12px var(--shadow);
+	position:sticky;
+	top:0;
+	z-index:100;
 }
-
 .logo{
-width:28px;
-height:28px;
-background:var(--accent);
-border-radius:6px;
-transform:rotate(15deg);
+	width:28px;
+	height:28px;
+	background:var(--accent);
+	border-radius:6px;
+	transform:rotate(15deg);
 }
-
 .nav-left{display:flex;align-items:center;gap:30px;}
 .nav-links a{margin-right:18px;font-weight:600;cursor:pointer;}
 .nav-links a:hover{opacity:.6}
-
-.search-bar input{
-padding:8px 14px;border-radius:8px;border:1px solid #ddd;width:240px;
-}
-
+.search-bar input{padding:8px 14px;border-radius:8px;border:1px solid #ddd;width:240px;}
 .nav-right{display:flex;gap:10px;align-items:center;}
-
 .btn{
-padding:8px 16px;border-radius:8px;border:none;
-cursor:pointer;font-weight:600;transition:.2s;
+	padding:8px 16px;border-radius:8px;border:none;
+	cursor:pointer;font-weight:600;transition:.2s;
 }
 .btn-primary{background:var(--accent);color:#fff;}
 .btn:hover{transform:scale(1.05);box-shadow:0 6px 18px var(--shadow);}
-
 .container{padding:40px;}
-
-.section-title{
-font-size:22px;
-margin-bottom:20px;
-font-weight:700;
-}
-
-.carousel{
-display:flex;
-gap:20px;
-overflow-x:auto;
-padding-bottom:10px;
-scroll-behavior:smooth;
-}
+.section-title{font-size:22px;margin-bottom:20px;font-weight:700;}
+.carousel{display:flex;gap:20px;overflow-x:auto;padding-bottom:10px;scroll-behavior:smooth;}
 .carousel::-webkit-scrollbar{display:none;}
-
-.carousel-card{
-min-width:260px;
-height:150px;
-border-radius:14px;
-background-size:cover;
-background-position:center;
-box-shadow:0 6px 18px var(--shadow);
-transition:.3s;
-}
+.carousel-card{min-width:260px;height:150px;border-radius:14px;background-size:cover;background-position:center;box-shadow:0 6px 18px var(--shadow);transition:.3s;cursor:pointer;}
 .carousel-card:hover{transform:scale(1.05);}
-
-.categories{
-display:flex;
-gap:12px;
-margin-bottom:20px;
-flex-wrap:wrap;
-}
-
-.category{
-padding:6px 14px;
-border-radius:20px;
-background:var(--card);
-cursor:pointer;
-box-shadow:0 3px 8px var(--shadow);
-font-size:14px;
-}
-.category.active{
-background:var(--accent);
-color:white;
-}
-
-.grid{
-display:grid;
-grid-template-columns:repeat(auto-fill,minmax(220px,1fr));
-gap:25px;
-}
-
-.card{
-background:var(--card);
-border-radius:14px;
-padding:12px;
-box-shadow:0 6px 18px var(--shadow);
-transition:.25s;
-position:relative;
-}
+.categories{display:flex;gap:12px;margin-bottom:20px;flex-wrap:wrap;}
+.category{padding:6px 14px;border-radius:20px;background:var(--card);cursor:pointer;box-shadow:0 3px 8px var(--shadow);font-size:14px;}
+.category.active{background:var(--accent);color:white;}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:25px;}
+.card{background:var(--card);border-radius:14px;padding:12px;box-shadow:0 6px 18px var(--shadow);transition:.25s;position:relative;}
 .card:hover{transform:scale(1.04);}
-
-.thumb{
-height:130px;
-border-radius:10px;
-margin-bottom:10px;
-background-size:cover;
-background-position:center;
-}
-
-.meta{
-font-size:13px;
-color:var(--sub);
-margin-top:4px;
-}
-
-.badge{
-font-size:12px;
-padding:3px 6px;
-border-radius:6px;
-margin-left:6px;
-}
+.thumb{height:130px;border-radius:10px;margin-bottom:10px;background-size:cover;background-position:center;}
+.meta{font-size:13px;color:var(--sub);margin-top:4px;}
+.badge{font-size:12px;padding:3px 6px;border-radius:6px;margin-left:6px;}
 .verified{background:#3ba55d;color:#fff;}
 .admin{background:#e74c3c;color:#fff;}
-
-.modal{
-position:fixed;
-top:0;left:0;right:0;bottom:0;
-background:rgba(0,0,0,.5);
-display:flex;
-align-items:center;
-justify-content:center;
-display:none;
-}
-
-.modal-content{
-background:var(--card);
-padding:30px;
-border-radius:14px;
-width:300px;
-}
-
-input{
-width:100%;
-padding:8px;
-margin:6px 0;
-border-radius:6px;
-border:1px solid #ccc;
-}
-
-.favorite{
-position:absolute;
-top:10px;
-right:10px;
-cursor:pointer;
-font-size:18px;
-}
+.Developer{background:#e74c3c;color:#fff;}
+.modal{position:fixed;top:0;left:0;right:0;bottom:0;background:rgba(0,0,0,.5);display:flex;align-items:center;justify-content:center;display:none;}
+.modal-content{background:var(--card);padding:30px;border-radius:14px;width:300px;}
+input{width:100%;padding:8px;margin:6px 0;border-radius:6px;border:1px solid #ccc;}
+.favorite{position:absolute;top:10px;right:10px;cursor:pointer;font-size:18px;transition:.2s;}
+.favorite:hover{transform:scale(1.2);}
+.mobile .grid{grid-template-columns:1fr;}
+#userResults div,#friendsList div,#invites div{margin-bottom:8px;}
 </style>
 </head>
 <body>
 
 <div class="navbar">
-<div class="nav-left">
-<div class="logo"></div>
-<div class="nav-links">
-<a>Discover</a>
-<a>Marketplace</a>
-<a>Create</a>
-<a>Robux</a>
-</div>
-</div>
-
-<div class="search-bar">
-<input type="text" id="searchInput" placeholder="Search games...">
-</div>
-
-<div class="nav-right">
-<button class="btn" onclick="toggleDark()">Dark</button>
-<div id="authArea"></div>
-</div>
+	<div class="nav-left">
+		<div class="logo"></div>
+		<div class="nav-links">
+			<a onclick="navigate('discover')">Discover</a>
+			<a onclick="navigate('marketplace')">Marketplace</a>
+			<a onclick="navigate('create')">Create</a>
+			<a onclick="navigate('robux')">Robux</a>
+		</div>
+	</div>
+	<div class="search-bar">
+		<input type="text" id="searchInput" placeholder="Search games...">
+	</div>
+	<div class="nav-right">
+		<button class="btn" onclick="toggleDark(this)">Dark</button>
+		<div id="authArea"></div>
+	</div>
 </div>
 
 <div class="container">
-<div class="section-title">Trending</div>
-<div class="carousel" id="carousel"></div>
+	<div class="section-title">Trending</div>
+	<div class="carousel" id="carousel"></div>
 
-<div class="section-title">Categories</div>
-<div class="categories">
-<div class="category active" onclick="setCategory('')">All</div>
-<div class="category" onclick="setCategory('sim')">Simulator</div>
-<div class="category" onclick="setCategory('obby')">Obby</div>
-<div class="category" onclick="setCategory('rp')">Roleplay</div>
-</div>
+	<div class="section-title">Categories</div>
+	<div class="categories">
+		<div class="category active" onclick="setCategory('',event)">All</div>
+		<div class="category" onclick="setCategory('sim',event)">Simulator</div>
+		<div class="category" onclick="setCategory('obby',event)">Obby</div>
+		<div class="category" onclick="setCategory('rp',event)">Roleplay</div>
+		<div class="category" onclick="setCategory('house',event)">House</div>
+		<div class="category" onclick="setCategory('fighting',event)">Fighting</div>
+	</div>
 
-<div class="section-title">All Games</div>
-<div class="grid" id="grid"></div>
+	<div class="section-title">All Games</div>
+	<div class="grid" id="grid"></div>
+
+	<div class="section-title">Find Users</div>
+	<input type="text" id="findUserInput" placeholder="Find users..." oninput="renderUsers()">
+	<div id="userResults"></div>
+
+	<div class="section-title">Friends</div>
+	<div id="friendsList"></div>
+
+	<div class="section-title">Invites</div>
+	<div id="invites"></div>
+
+	<div id="adminPanel" style="display:none;">
+		<h3>Admin Panel</h3>
+		<input type="text" id="banUserInput" placeholder="Username to Ban/Kick">
+		<button onclick="banUser()">Ban User</button>
+		<button onclick="kickUser()">Kick User</button>
+		<button onclick="suspendUser()">Suspend User</button>
+		<button onclick="createEvent()">Create Event</button>
+	</div>
 </div>
 
 <div class="modal" id="authModal">
-<div class="modal-content">
-<h3 id="authTitle">Login</h3>
-<input id="username" placeholder="Username">
-<input id="password" type="password" placeholder="Password">
-<button class="btn btn-primary" onclick="submitAuth()">Submit</button>
-<button class="btn" onclick="closeAuth()">Cancel</button>
-</div>
+	<div class="modal-content">
+		<h3 id="authTitle">Login</h3>
+		<input id="username" placeholder="Username">
+		<input id="password" type="password" placeholder="Password">
+		<button class="btn btn-primary" onclick="submitAuth()">Submit</button>
+		<button class="btn" onclick="closeAuth()">Cancel</button>
+	</div>
 </div>
 
 <script>
-
-const defaultAdmin={
-username:"GameSphereAdmin",
-password:"admin123",
-verified:true,
-admin:true,
-favorites:[]
-};
-
-if(!localStorage.getItem("users")){
-localStorage.setItem("users",JSON.stringify([defaultAdmin]));
+// Mobile Detection
+function isMobile() {
+    return /Mobi|Android|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(navigator.userAgent);
 }
+if(isMobile()){document.body.classList.add("mobile");}
+
+// Dark Mode
+function toggleDark(btn){
+	document.body.classList.toggle("dark");
+	btn.innerText = document.body.classList.contains("dark") ? "Light" : "Dark";
+}
+
+// Navbar
+function navigate(page){
+	switch(page){
+		case "discover": window.scrollTo({top:0,behavior:"smooth"}); break;
+		case "marketplace": alert("Marketplace coming soon!"); break;
+		case "create": alert("Create game interface!"); break;
+		case "robux": alert("Robux store coming soon!"); break;
+	}
+}
+
+// Users
+const defaultUsers = [
+	{username:"Aceyboi_Dev",password:"ANHOWNER",verified:true,admin:true,favorites:[],friends:[],friendRequests:[],Developer:true,invites:[]},
+	{username:"Mikasa",password:"Zenith",verified:true,favorites:[],friends:[],friendRequests:[],Developer:true,invites:[]}
+];
+if(!localStorage.getItem("users")) localStorage.setItem("users",JSON.stringify(defaultUsers));
 
 let currentUser=null;
 let currentCategory="";
 let visibleCount=6;
 
+// Games List (including your Normal House games and TSBG)
 const games=[
-{title:"Brookhaven RP",placeId:4924922222,active:1240,visits:"28M",likes:95,cat:"rp",thumb:"https://picsum.photos/400/300?1"},
-{title:"Tower of Hell",placeId:1962086868,active:800,visits:"22M",likes:90,cat:"obby",thumb:"https://picsum.photos/400/300?2"},
-{title:"Adopt Me!",placeId:920587237,active:2100,visits:"32M",likes:97,cat:"rp",thumb:"https://picsum.photos/400/300?3"},
-{title:"Blox Fruits",placeId:2753915549,active:900,visits:"15M",likes:88,cat:"sim",thumb:"https://picsum.photos/400/300?4"},
-{title:"Arsenal",placeId:286090429,active:750,visits:"16M",likes:89,cat:"sim",thumb:"https://picsum.photos/400/300?5"},
-{title:"Pet Simulator X",placeId:6284583030,active:620,visits:"14M",likes:91,cat:"sim",thumb:"https://picsum.photos/400/300?6"},
-{title:"Bee Swarm Simulator",placeId:1537690962,active:580,visits:"12M",likes:87,cat:"sim",thumb:"https://picsum.photos/400/300?7"},
-{title:"Murder Mystery 2",placeId:142823291,active:600,visits:"18M",likes:92,cat:"rp",thumb:"https://picsum.photos/400/300?8"}
+	{title:"Brookhaven RP",placeId:4924922222,active:1240,visits:"28M",likes:95,cat:"rp",thumb:"https://picsum.photos/400/300?1"},
+	{title:"Tower of Hell",placeId:1962086868,active:800,visits:"22M",likes:90,cat:"obby",thumb:"https://picsum.photos/400/300?2"},
+	{title:"Adopt Me!",placeId:920587237,active:2100,visits:"32M",likes:97,cat:"rp",thumb:"https://picsum.photos/400/300?3"},
+	{title:"Blox Fruits",placeId:2753915549,active:900,visits:"15M",likes:88,cat:"sim",thumb:"https://picsum.photos/400/300?4"},
+	{title:"Arsenal",placeId:286090429,active:750,visits:"16M",likes:89,cat:"sim",thumb:"https://picsum.photos/400/300?5"},
+	{title:"Pet Simulator X",placeId:6284583030,active:620,visits:"14M",likes:91,cat:"sim",thumb:"https://picsum.photos/400/300?6"},
+	{title:"Bee Swarm Simulator",placeId:1537690962,active:580,visits:"12M",likes:87,cat:"sim",thumb:"https://picsum.photos/400/300?7"},
+	{title:"Murder Mystery 2",placeId:142823291,active:600,visits:"18M",likes:92,cat:"rp",thumb:"https://picsum.photos/400/300?8"},
+	{title:"[VoiceChat] A Normal House",placeId:121250234569419,active:0,visits:"3,689",likes:0,cat:"house",thumb:"https://www.roblox.com/asset-thumbnail/image?assetId=121250234569419&width=420&height=420&format=png"},
+	{title:"A Normal House Revamped",placeId:128987876985812,active:0,visits:"52",likes:0,cat:"house",thumb:"https://www.roblox.com/asset-thumbnail/image?assetId=128987876985812&width=420&height=420&format=png"},
+	{title:"The Strongest Battlegrounds (TSBG)",placeId:10449761463,active:9000,visits:"16B+",likes:92,cat:"fighting",thumb:"https://www.roblox.com/asset-thumbnail/image?assetId=10449761463&width=420&height=420&format=png"}
 ];
 
+// --- Authentication ---
 function renderAuth(){
-const area=document.getElementById("authArea");
-if(currentUser){
-area.innerHTML=`${currentUser.username}
-${currentUser.verified?'<span class="badge verified">✔ Verified</span>':''}
-${currentUser.admin?'<span class="badge admin">🛡 Admin</span>':''}
-<button class="btn" onclick="logout()">Logout</button>`;
-}else{
-area.innerHTML=`<button class="btn" onclick="openAuth('login')">Login</button>
-<button class="btn btn-primary" onclick="openAuth('signup')">Sign Up</button>`;
+	const area=document.getElementById("authArea");
+	if(currentUser){
+		area.innerHTML=`${currentUser.username}
+			${currentUser.verified?'<span class="badge verified">✔ Verified</span>':''}
+			${currentUser.admin?'<span class="badge admin">🛡 Admin</span>':''}
+			${currentUser.Developer?'<span class="badge Developer">🛡 Developer</span>':''}
+			<button class="btn" onclick="logout()">Logout</button>`;
+		renderAdminPanel();
+	}else{
+		area.innerHTML=`<button class="btn" onclick="openAuth('login')">Login</button>
+			<button class="btn btn-primary" onclick="openAuth('signup')">Sign Up</button>`;
+		document.getElementById("adminPanel").style.display="none";
+	}
 }
-}
-
 function openAuth(type){
-document.getElementById("authModal").style.display="flex";
-document.getElementById("authTitle").innerText=type==="login"?"Login":"Sign Up";
-window.authType=type;
+	document.getElementById("authModal").style.display="flex";
+	document.getElementById("authTitle").innerText=type==="login"?"Login":"Sign Up";
+	window.authType=type;
 }
-
-function closeAuth(){
-document.getElementById("authModal").style.display="none";
-}
-
+function closeAuth(){document.getElementById("authModal").style.display="none";}
 function submitAuth(){
-const u=document.getElementById("username").value;
-const p=document.getElementById("password").value;
-let users=JSON.parse(localStorage.getItem("users"));
+	const u=document.getElementById("username").value;
+	const p=document.getElementById("password").value;
+	let users=JSON.parse(localStorage.getItem("users"));
+	if(window.authType==="signup"){
+		users.push({username:u,password:p,verified:false,admin:false,favorites:[],friends:[],friendRequests:[],Developer:false,invites:[]});
+		localStorage.setItem("users",JSON.stringify(users));
+		alert("Account created!");
+	}else{
+		let found=users.find(x=>x.username===u && x.password===p);
+		if(found){currentUser=found;alert("Logged in!");}else{alert("Invalid login");}
+	}
+	closeAuth();renderAuth();renderGames();renderFriends();renderInvites();
+}
+function logout(){currentUser=null;renderAuth();renderGames();renderFriends();renderInvites();}
 
-if(window.authType==="signup"){
-users.push({username:u,password:p,verified:false,admin:false,favorites:[]});
-localStorage.setItem("users",JSON.stringify(users));
-alert("Account created!");
-}else{
-let found=users.find(x=>x.username===u && x.password===p);
-if(found){
-currentUser=found;
-alert("Logged in!");
-}else{
-alert("Invalid login");
+// --- Friends System ---
+function renderUsers(){
+	const search = document.getElementById("findUserInput").value.toLowerCase();
+	const users = JSON.parse(localStorage.getItem("users"));
+	const results = users.filter(u => u.username.toLowerCase().includes(search) && u.username !== (currentUser?.username || ""));
+	const container = document.getElementById("userResults");
+	container.innerHTML = "";
+	results.forEach(u=>{
+		let div = document.createElement("div");
+		div.innerHTML = `${u.username} <button onclick="sendFriendRequest('${u.username}')">Add Friend</button>`;
+		container.appendChild(div);
+	});
 }
+function sendFriendRequest(targetUsername){
+	if(!currentUser) return alert("Login first!");
+	let users = JSON.parse(localStorage.getItem("users"));
+	let target = users.find(u => u.username === targetUsername);
+	if(!target) return alert("User not found");
+	if(target.friendRequests.includes(currentUser.username)) return alert("Request already sent");
+	target.friendRequests.push(currentUser.username);
+	localStorage.setItem("users",JSON.stringify(users));
+	alert("Friend request sent!");
 }
-closeAuth();
-renderAuth();
+function renderFriends(){
+	if(!currentUser) return;
+	const container=document.getElementById("friendsList");
+	container.innerHTML="";
+	currentUser.friends.forEach(f=>{
+		let div = document.createElement("div");
+		div.innerHTML = `${f} <button onclick="inviteFriend(selectedGameId,'${f}')">Invite</button>`;
+		container.appendChild(div);
+	});
+}
+function acceptFriendRequest(username){
+	let users = JSON.parse(localStorage.getItem("users"));
+	let user = users.find(u => u.username===currentUser.username);
+	user.friends.push(username);
+	user.friendRequests = user.friendRequests.filter(u=>u!==username);
+	let friend = users.find(u => u.username===username);
+	friend.friends.push(currentUser.username);
+	localStorage.setItem("users",JSON.stringify(users));
+	renderFriends();
+}
+function inviteFriend(gameId,friendUsername){
+	alert(`${friendUsername} has been invited to play!`);
 }
 
-function logout(){
-currentUser=null;
-renderAuth();
+// --- Admin Panel ---
+function renderAdminPanel(){
+	if(currentUser?.admin || currentUser?.Developer){
+		document.getElementById("adminPanel").style.display="block";
+	}else{
+		document.getElementById("adminPanel").style.display="none";
+	}
 }
-
-function toggleDark(){
-document.body.classList.toggle("dark");
+function banUser(){
+	const username=document.getElementById("banUserInput").value;
+	let users=JSON.parse(localStorage.getItem("users"));
+	users=users.filter(u=>u.username!==username);
+	localStorage.setItem("users",JSON.stringify(users));
+	alert(`${username} has been banned`);
 }
+function kickUser(){alert("Kick functionality executed");}
+function suspendUser(){alert("Suspend functionality executed");}
+function createEvent(){alert("Event created!");}
 
-function setCategory(cat){
-currentCategory=cat;
-visibleCount=6;
-document.querySelectorAll(".category").forEach(c=>c.classList.remove("active"));
-event.target.classList.add("active");
-renderGames();
-}
-
+// --- Games Rendering ---
 function renderCarousel(){
-const c=document.getElementById("carousel");
-c.innerHTML="";
-games.slice(0,5).forEach(g=>{
-let d=document.createElement("div");
-d.className="carousel-card";
-d.style.backgroundImage=`url('${g.thumb}')`;
-c.appendChild(d);
-});
+	const c=document.getElementById("carousel");
+	c.innerHTML="";
+	games.slice(0,5).forEach(g=>{
+		let d=document.createElement("div");
+		d.className="carousel-card";
+		d.style.backgroundImage=`url('${g.thumb}')`;
+		d.onclick = ()=>playGame(g.placeId);
+		c.appendChild(d);
+	});
 }
-
 function renderGames(){
-const grid=document.getElementById("grid");
-grid.innerHTML="";
-let filtered=games.filter(g=>g.title.toLowerCase().includes(document.getElementById("searchInput").value.toLowerCase()) && (currentCategory===""||g.cat===currentCategory));
-filtered.slice(0,visibleCount).forEach(g=>{
-let fav=currentUser && currentUser.favorites.includes(g.placeId);
-let card=document.createElement("div");
-card.className="card";
-card.innerHTML=`
-<div class="favorite" onclick="toggleFav(${g.placeId})">${fav?"❤️":"🤍"}</div>
-<div class="thumb" style="background-image:url('${g.thumb}')"></div>
-<b>${g.title}</b>
-<div class="meta">${g.active} Active • ${g.visits} Visits • ${g.likes}% 👍</div>
-<button class="btn btn-primary" onclick="playGame(${g.placeId})">Play</button>
-`;
-grid.appendChild(card);
-});
+	const grid=document.getElementById("grid");
+	grid.innerHTML="";
+	let searchTerm=document.getElementById("searchInput").value.trim().toLowerCase();
+	let filtered=games.filter(g=>g.title.toLowerCase().includes(searchTerm) && (currentCategory==="" || g.cat===currentCategory));
+	filtered.slice(0,visibleCount).forEach(g=>{
+		let fav=currentUser && currentUser.favorites.includes(g.placeId);
+		let card=document.createElement("div");
+		card.className="card";
+		card.innerHTML=`
+			<div class="favorite" onclick="toggleFav(${g.placeId})">${fav?"❤️":"🤍"}</div>
+			<div class="thumb" style="background-image:url('${g.thumb}')"></div>
+			<b>${g.title}</b>
+			<div class="meta">${g.active} Active • ${g.visits} Visits • ${g.likes}% 👍</div>
+			<button class="btn btn-primary" onclick="playGame(${g.placeId})">Play</button>
+		`;
+		grid.appendChild(card);
+	});
 }
-
 function toggleFav(id){
-if(!currentUser) return alert("Login first!");
-let favs=currentUser.favorites;
-if(favs.includes(id)){
-currentUser.favorites=favs.filter(f=>f!==id);
-}else{
-favs.push(id);
+	if(!currentUser) return alert("Login first!");
+	let favs=currentUser.favorites;
+	if(favs.includes(id)){currentUser.favorites=favs.filter(f=>f!==id);}else{favs.push(id);}
+	let users=JSON.parse(localStorage.getItem("users"));
+	users=users.map(u=>u.username===currentUser.username?currentUser:u);
+	localStorage.setItem("users",JSON.stringify(users));
+	renderGames();
 }
-let users=JSON.parse(localStorage.getItem("users"));
-users=users.map(u=>u.username===currentUser.username?currentUser:u);
-localStorage.setItem("users",JSON.stringify(users));
-renderGames();
+function playGame(id){window.location.href="roblox://placeId="+id;}
+
+// --- Category ---
+function setCategory(cat,event){
+	currentCategory=cat;
+	visibleCount=6;
+	document.querySelectorAll(".category").forEach(c=>c.classList.remove("active"));
+	event.target.classList.add("active");
+	renderGames();
 }
 
-function playGame(id){
-window.location.href="roblox://placeId="+id;
-}
-
+// --- Infinite Scroll ---
 window.addEventListener("scroll",()=>{
-if((window.innerHeight+window.scrollY)>=document.body.offsetHeight-100){
-visibleCount+=2;
-renderGames();
-}
+	if((window.innerHeight+window.scrollY)>=document.body.offsetHeight-100){
+		visibleCount+=2;
+		renderGames();
+	}
 });
-
 document.getElementById("searchInput").addEventListener("input",renderGames);
 
+// Invites Rendering
+function renderInvites(){
+	if(!currentUser || !currentUser.invites) return;
+	const container=document.getElementById("invites");
+	container.innerHTML="";
+	currentUser.invites.forEach(inv=>{
+		let div=document.createElement("div");
+		div.innerHTML=`Game Invite from ${inv.from} <button onclick="playGame(${inv.gameId})">Join</button>`;
+		container.appendChild(div);
+	});
+}
+
+// Initialize
 renderAuth();
 renderCarousel();
 renderGames();
-
+renderFriends();
+renderInvites();
 </script>
 </body>
 </html>
